@@ -11,9 +11,11 @@ public class ClassMetricsCalculator {
     public Result calculate(Map<String, ClassInfo> classes) {
         Map<String, Integer> depths = new HashMap<>();
         Map<String, ClassMetrics> metricsByClass = new LinkedHashMap<>();
+        MethodOverrideCounter overrideCounter = new MethodOverrideCounter(classes);
         int maxDepth = 0;
         long totalDepth = 0;
         long totalFields = 0;
+        long totalOverrides = 0;
         AbcMetrics projectAbc = AbcMetrics.ZERO;
 
         for (ClassInfo classInfo : classes.values()) {
@@ -24,16 +26,20 @@ public class ClassMetricsCalculator {
 
             int depth = inheritanceDepth(classInfo, classes, depths);
             int fieldCount = classInfo.fields().size();
-            metricsByClass.put(classInfo.name(), new ClassMetrics(depth, fieldCount));
+            int overrideCount = overrideCounter.count(classInfo);
+            metricsByClass.put(classInfo.name(), new ClassMetrics(depth, fieldCount, overrideCount));
             maxDepth = Math.max(maxDepth, depth);
             totalDepth += depth;
             totalFields += fieldCount;
+            totalOverrides += overrideCount;
         }
 
         int classCount = metricsByClass.size();
         double averageDepth = classCount == 0 ? 0.0 : (double) totalDepth / classCount;
         double averageFields = classCount == 0 ? 0.0 : (double) totalFields / classCount;
-        return new Result(Collections.unmodifiableMap(metricsByClass), maxDepth, averageDepth, averageFields, projectAbc);
+        double averageOverrides = classCount == 0 ? 0.0 : (double) totalOverrides / classCount;
+        return new Result(Collections.unmodifiableMap(metricsByClass), maxDepth, averageDepth, averageFields,
+                averageOverrides, projectAbc);
     }
 
     private int inheritanceDepth(ClassInfo classInfo, Map<String, ClassInfo> classes, Map<String, Integer> depths) {
@@ -61,7 +67,7 @@ public class ClassMetricsCalculator {
         return depth;
     }
 
-    public record ClassMetrics(int inheritanceDepth, int fieldCount) {
+    public record ClassMetrics(int inheritanceDepth, int fieldCount, int overriddenMethodCount) {
     }
 
     public record Result(
@@ -69,6 +75,7 @@ public class ClassMetricsCalculator {
             int maxInheritanceDepth,
             double averageInheritanceDepth,
             double averageFieldCount,
+            double averageOverriddenMethodCount,
             AbcMetrics abc
     ) {
     }

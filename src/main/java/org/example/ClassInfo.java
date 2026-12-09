@@ -11,12 +11,14 @@ public record ClassInfo(
         int access,
         List<Member> fields,
         List<Member> methods,
-        AbcMetrics abc
+        AbcMetrics abc,
+        List<MethodBridge> methodBridges
 ) {
     public ClassInfo {
         interfaces = List.copyOf(interfaces);
         fields = List.copyOf(fields);
         methods = List.copyOf(methods);
+        methodBridges = List.copyOf(methodBridges);
     }
 
     public boolean isInterface() {
@@ -24,5 +26,8 @@ public record ClassInfo(
     }
 
     public record Member(String name, String descriptor, int access) {
+    }
+
+    public record MethodBridge(String name, String descriptor, String targetDescriptor) {
     }
 }

@@ -56,6 +56,7 @@ public class JarClassReader {
         private int access;
         private final List<ClassInfo.Member> fields = new ArrayList<>();
         private final List<ClassInfo.Member> methods = new ArrayList<>();
+        private final List<ClassInfo.MethodBridge> methodBridges = new ArrayList<>();
         private final AbcInstructionCounter abcCounter = new AbcInstructionCounter();
 
         ClassInfoVisitor() {
@@ -79,11 +80,24 @@ public class JarClassReader {
         @Override
         public MethodVisitor visitMethod(int access, String name, String descriptor, String signature, String[] exceptions) {
             methods.add(new ClassInfo.Member(name, descriptor, access));
-            return abcCounter;
+            if ((access & Opcodes.ACC_BRIDGE) == 0 || (access & (Opcodes.ACC_PRIVATE | Opcodes.ACC_STATIC)) != 0) {
+                return abcCounter;
+            }
+            return new MethodVisitor(Opcodes.ASM9, abcCounter) {
+                @Override
+                public void visitMethodInsn(int opcode, String owner, String targetName, String targetDescriptor,
+                                            boolean isInterface) {
+                    super.visitMethodInsn(opcode, owner, targetName, targetDescriptor, isInterface);
+                    if (opcode != Opcodes.INVOKESTATIC && ClassInfoVisitor.this.name.equals(owner)
+                            && name.equals(targetName) && !descriptor.equals(targetDescriptor)) {
+                        methodBridges.add(new ClassInfo.MethodBridge(name, descriptor, targetDescriptor));
+                    }
+                }
+            };
         }
 
         ClassInfo toClassInfo() {
-            return new ClassInfo(name, superName, interfaces, access, fields, methods, abcCounter.metrics());
+            return new ClassInfo(name, superName, interfaces, access, fields, methods, abcCounter.metrics(), methodBridges);
         }
     }
 }

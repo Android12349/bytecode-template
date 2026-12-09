@@ -24,22 +24,22 @@ class ClassMetricsCalculatorTest {
                 "CONSTANT", "I", Opcodes.ACC_PUBLIC | Opcodes.ACC_STATIC | Opcodes.ACC_FINAL);
 
         Map<String, ClassInfo> classes = new LinkedHashMap<>();
-        classes.put("Leaf", new ClassInfo("Leaf", "Middle", List.of(), 0, List.of(), List.of(), AbcMetrics.ZERO));
+        classes.put("Leaf", new ClassInfo("Leaf", "Middle", List.of(), 0, List.of(), List.of(), AbcMetrics.ZERO, List.of()));
         classes.put("Middle", new ClassInfo("Middle", "Root", List.of("Marker"), 0,
-                List.of(generatedStaticField), List.of(), AbcMetrics.ZERO));
+                List.of(generatedStaticField), List.of(), AbcMetrics.ZERO, List.of()));
         classes.put("Root", new ClassInfo("Root", "external/Base", List.of(), Opcodes.ACC_ABSTRACT,
-                List.of(instanceField), List.of(), AbcMetrics.ZERO));
+                List.of(instanceField), List.of(), AbcMetrics.ZERO, List.of()));
         classes.put("Separate", new ClassInfo("Separate", "java/lang/Object", List.of(), 0,
-                List.of(), List.of(), AbcMetrics.ZERO));
+                List.of(), List.of(), AbcMetrics.ZERO, List.of()));
         classes.put("Marker", new ClassInfo("Marker", "java/lang/Object", List.of(), Opcodes.ACC_INTERFACE,
-                List.of(interfaceConstant), List.of(), AbcMetrics.ZERO));
+                List.of(interfaceConstant), List.of(), AbcMetrics.ZERO, List.of()));
 
         ClassMetricsCalculator.Result result = calculator.calculate(classes);
 
-        assertEquals(new ClassMetricsCalculator.ClassMetrics(0, 1), result.byClass().get("Root"));
-        assertEquals(new ClassMetricsCalculator.ClassMetrics(1, 1), result.byClass().get("Middle"));
-        assertEquals(new ClassMetricsCalculator.ClassMetrics(2, 0), result.byClass().get("Leaf"));
-        assertEquals(new ClassMetricsCalculator.ClassMetrics(0, 0), result.byClass().get("Separate"));
+        assertEquals(new ClassMetricsCalculator.ClassMetrics(0, 1, 0), result.byClass().get("Root"));
+        assertEquals(new ClassMetricsCalculator.ClassMetrics(1, 1, 0), result.byClass().get("Middle"));
+        assertEquals(new ClassMetricsCalculator.ClassMetrics(2, 0, 0), result.byClass().get("Leaf"));
+        assertEquals(new ClassMetricsCalculator.ClassMetrics(0, 0, 0), result.byClass().get("Separate"));
         assertFalse(result.byClass().containsKey("Marker"));
         assertEquals(2, result.maxInheritanceDepth());
         assertEquals(0.75, result.averageInheritanceDepth());
@@ -49,7 +49,7 @@ class ClassMetricsCalculatorTest {
     @Test
     void returnsZerosWhenThereAreNoClassesToCount() {
         ClassInfo marker = new ClassInfo("Marker", "java/lang/Object", List.of(), Opcodes.ACC_INTERFACE,
-                List.of(), List.of(), AbcMetrics.ZERO);
+                List.of(), List.of(), AbcMetrics.ZERO, List.of());
 
         ClassMetricsCalculator.Result result = calculator.calculate(Map.of("Marker", marker));
 
@@ -57,12 +57,13 @@ class ClassMetricsCalculatorTest {
         assertEquals(0, result.maxInheritanceDepth());
         assertEquals(0.0, result.averageInheritanceDepth());
         assertEquals(0.0, result.averageFieldCount());
+        assertEquals(0.0, result.averageOverriddenMethodCount());
     }
 
     @Test
     void rejectsCyclicSuperclassChains() {
-        ClassInfo first = new ClassInfo("First", "Second", List.of(), 0, List.of(), List.of(), AbcMetrics.ZERO);
-        ClassInfo second = new ClassInfo("Second", "First", List.of(), 0, List.of(), List.of(), AbcMetrics.ZERO);
+        ClassInfo first = new ClassInfo("First", "Second", List.of(), 0, List.of(), List.of(), AbcMetrics.ZERO, List.of());
+        ClassInfo second = new ClassInfo("Second", "First", List.of(), 0, List.of(), List.of(), AbcMetrics.ZERO, List.of());
 
         assertThrows(IllegalArgumentException.class,
                 () -> calculator.calculate(Map.of("First", first, "Second", second)));

@@ -33,6 +33,7 @@ public class Example {
                 if (classMetrics != null) {
                     System.out.println("  Inheritance depth: " + classMetrics.inheritanceDepth());
                     System.out.println("  Declared field count: " + classMetrics.fieldCount());
+                    System.out.println("  Overridden method count: " + classMetrics.overriddenMethodCount());
                 }
                 printAbc(classInfo.abc());
             }
@@ -43,6 +44,7 @@ public class Example {
             System.out.println("  Maximum inheritance depth: " + metrics.maxInheritanceDepth());
             System.out.println("  Average inheritance depth: " + metrics.averageInheritanceDepth());
             System.out.println("  Average declared field count: " + metrics.averageFieldCount());
+            System.out.println("  Average overridden method count: " + metrics.averageOverriddenMethodCount());
             printAbc(metrics.abc());
         } catch (IOException | IllegalArgumentException e) {
             System.err.println("Could not analyze JAR " + jarPath + ": " + e.getMessage());
