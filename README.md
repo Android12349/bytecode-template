@@ -110,3 +110,25 @@
 - [Java Virtual Machine Specification](https://docs.oracle.com/javase/specs/jvms/se25/html/index.html)
 - [Class-File API — документация JDK](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/classfile/package-summary.html)
 - [JEP 484 — Class-File API](https://openjdk.org/jeps/484)
+
+## Сборка и запуск
+
+Проект проверен на JDK 21. Команды для PowerShell выполняются из корня репозитория. Если локальный кэш пуст, при первой сборке понадобится доступ к сети для скачивания Gradle и зависимостей.
+
+```powershell
+.\gradlew.bat clean build
+.\gradlew.bat run --args='src/main/resources/sample.jar reports/sample.json'
+```
+
+Чтобы запустить только тесты, используй `.\gradlew.bat test`.
+
+Первый аргумент программы — путь к JAR, второй — путь к JSON-отчёту. Если опустить второй аргумент, отчёт сохранится в `build/reports/bytecode/<имя-архива>.json`. При запуске без аргументов программа анализирует `src/main/resources/sample.jar`.
+
+Для путей с пробелами в PowerShell можно собрать и запустить программу через BAT-файл из локального дистрибутива.
+
+```powershell
+.\gradlew.bat installDist
+.\build\install\bytecode-template\bin\bytecode-template.bat "src/main/resources/sample.jar" "build/reports/bytecode/sample report.json"
+```
+
+Анализатор читает `.class`-файлы из архива без запуска приложения. Консоль и JSON содержат метрики наследования, ABC, число объявленных полей и число переопределённых или реализованных методов. В JSON `project` содержит сводку по JAR, а `types` — результаты по классам и интерфейсам.
