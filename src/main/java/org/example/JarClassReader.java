@@ -31,6 +31,8 @@ public class JarClassReader {
                 try (InputStream input = jar.getInputStream(entry)) {
                     ClassReader reader = new ClassReader(input);
                     reader.accept(visitor, ClassReader.SKIP_DEBUG | ClassReader.SKIP_FRAMES);
+                } catch (IllegalArgumentException | IndexOutOfBoundsException | NegativeArraySizeException e) {
+                    throw new IOException("Invalid class entry " + entry.getName() + ": " + e.getMessage(), e);
                 }
                 ClassInfo classInfo = visitor.toClassInfo();
                 classes.put(classInfo.name(), classInfo);
