@@ -14,8 +14,10 @@ public class ClassMetricsCalculator {
         int maxDepth = 0;
         long totalDepth = 0;
         long totalFields = 0;
+        AbcMetrics projectAbc = AbcMetrics.ZERO;
 
         for (ClassInfo classInfo : classes.values()) {
+            projectAbc = projectAbc.plus(classInfo.abc());
             if (classInfo.isInterface()) {
                 continue;
             }
@@ -31,7 +33,7 @@ public class ClassMetricsCalculator {
         int classCount = metricsByClass.size();
         double averageDepth = classCount == 0 ? 0.0 : (double) totalDepth / classCount;
         double averageFields = classCount == 0 ? 0.0 : (double) totalFields / classCount;
-        return new Result(Collections.unmodifiableMap(metricsByClass), maxDepth, averageDepth, averageFields);
+        return new Result(Collections.unmodifiableMap(metricsByClass), maxDepth, averageDepth, averageFields, projectAbc);
     }
 
     private int inheritanceDepth(ClassInfo classInfo, Map<String, ClassInfo> classes, Map<String, Integer> depths) {
@@ -66,7 +68,8 @@ public class ClassMetricsCalculator {
             Map<String, ClassMetrics> byClass,
             int maxInheritanceDepth,
             double averageInheritanceDepth,
-            double averageFieldCount
+            double averageFieldCount,
+            AbcMetrics abc
     ) {
     }
 }

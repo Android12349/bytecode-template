@@ -10,7 +10,8 @@ public record ClassInfo(
         List<String> interfaces,
         int access,
         List<Member> fields,
-        List<Member> methods
+        List<Member> methods,
+        AbcMetrics abc
 ) {
     public ClassInfo {
         interfaces = List.copyOf(interfaces);

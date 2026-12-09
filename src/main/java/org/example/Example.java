@@ -34,6 +34,7 @@ public class Example {
                     System.out.println("  Inheritance depth: " + classMetrics.inheritanceDepth());
                     System.out.println("  Declared field count: " + classMetrics.fieldCount());
                 }
+                printAbc(classInfo.abc());
             }
 
             System.out.println();
@@ -42,9 +43,15 @@ public class Example {
             System.out.println("  Maximum inheritance depth: " + metrics.maxInheritanceDepth());
             System.out.println("  Average inheritance depth: " + metrics.averageInheritanceDepth());
             System.out.println("  Average declared field count: " + metrics.averageFieldCount());
+            printAbc(metrics.abc());
         } catch (IOException | IllegalArgumentException e) {
             System.err.println("Could not analyze JAR " + jarPath + ": " + e.getMessage());
             System.exit(1);
         }
+    }
+
+    private static void printAbc(AbcMetrics abc) {
+        System.out.println("  ABC: A=" + abc.assignments() + ", B=" + abc.branches()
+                + ", C=" + abc.conditions() + ", value=" + abc.value());
     }
 }

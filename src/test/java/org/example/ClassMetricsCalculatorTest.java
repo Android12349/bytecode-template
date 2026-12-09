@@ -24,14 +24,15 @@ class ClassMetricsCalculatorTest {
                 "CONSTANT", "I", Opcodes.ACC_PUBLIC | Opcodes.ACC_STATIC | Opcodes.ACC_FINAL);
 
         Map<String, ClassInfo> classes = new LinkedHashMap<>();
-        classes.put("Leaf", new ClassInfo("Leaf", "Middle", List.of(), 0, List.of(), List.of()));
+        classes.put("Leaf", new ClassInfo("Leaf", "Middle", List.of(), 0, List.of(), List.of(), AbcMetrics.ZERO));
         classes.put("Middle", new ClassInfo("Middle", "Root", List.of("Marker"), 0,
-                List.of(generatedStaticField), List.of()));
+                List.of(generatedStaticField), List.of(), AbcMetrics.ZERO));
         classes.put("Root", new ClassInfo("Root", "external/Base", List.of(), Opcodes.ACC_ABSTRACT,
-                List.of(instanceField), List.of()));
-        classes.put("Separate", new ClassInfo("Separate", "java/lang/Object", List.of(), 0, List.of(), List.of()));
+                List.of(instanceField), List.of(), AbcMetrics.ZERO));
+        classes.put("Separate", new ClassInfo("Separate", "java/lang/Object", List.of(), 0,
+                List.of(), List.of(), AbcMetrics.ZERO));
         classes.put("Marker", new ClassInfo("Marker", "java/lang/Object", List.of(), Opcodes.ACC_INTERFACE,
-                List.of(interfaceConstant), List.of()));
+                List.of(interfaceConstant), List.of(), AbcMetrics.ZERO));
 
         ClassMetricsCalculator.Result result = calculator.calculate(classes);
 
@@ -48,7 +49,7 @@ class ClassMetricsCalculatorTest {
     @Test
     void returnsZerosWhenThereAreNoClassesToCount() {
         ClassInfo marker = new ClassInfo("Marker", "java/lang/Object", List.of(), Opcodes.ACC_INTERFACE,
-                List.of(), List.of());
+                List.of(), List.of(), AbcMetrics.ZERO);
 
         ClassMetricsCalculator.Result result = calculator.calculate(Map.of("Marker", marker));
 
@@ -60,8 +61,8 @@ class ClassMetricsCalculatorTest {
 
     @Test
     void rejectsCyclicSuperclassChains() {
-        ClassInfo first = new ClassInfo("First", "Second", List.of(), 0, List.of(), List.of());
-        ClassInfo second = new ClassInfo("Second", "First", List.of(), 0, List.of(), List.of());
+        ClassInfo first = new ClassInfo("First", "Second", List.of(), 0, List.of(), List.of(), AbcMetrics.ZERO);
+        ClassInfo second = new ClassInfo("Second", "First", List.of(), 0, List.of(), List.of(), AbcMetrics.ZERO);
 
         assertThrows(IllegalArgumentException.class,
                 () -> calculator.calculate(Map.of("First", first, "Second", second)));

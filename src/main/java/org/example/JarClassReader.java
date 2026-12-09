@@ -27,10 +27,10 @@ public class JarClassReader {
                     continue;
                 }
 
-                MetadataVisitor visitor = new MetadataVisitor();
+                ClassInfoVisitor visitor = new ClassInfoVisitor();
                 try (InputStream input = jar.getInputStream(entry)) {
                     ClassReader reader = new ClassReader(input);
-                    reader.accept(visitor, ClassReader.SKIP_CODE | ClassReader.SKIP_DEBUG | ClassReader.SKIP_FRAMES);
+                    reader.accept(visitor, ClassReader.SKIP_DEBUG | ClassReader.SKIP_FRAMES);
                 }
                 ClassInfo classInfo = visitor.toClassInfo();
                 classes.put(classInfo.name(), classInfo);
@@ -49,15 +49,16 @@ public class JarClassReader {
                 && !name.endsWith("/package-info.class");
     }
 
-    private static class MetadataVisitor extends ClassVisitor {
+    private static class ClassInfoVisitor extends ClassVisitor {
         private String name;
         private String superName;
         private List<String> interfaces;
         private int access;
         private final List<ClassInfo.Member> fields = new ArrayList<>();
         private final List<ClassInfo.Member> methods = new ArrayList<>();
+        private final AbcInstructionCounter abcCounter = new AbcInstructionCounter();
 
-        MetadataVisitor() {
+        ClassInfoVisitor() {
             super(Opcodes.ASM9);
         }
 
@@ -78,11 +79,11 @@ public class JarClassReader {
         @Override
         public MethodVisitor visitMethod(int access, String name, String descriptor, String signature, String[] exceptions) {
             methods.add(new ClassInfo.Member(name, descriptor, access));
-            return null;
+            return abcCounter;
         }
 
         ClassInfo toClassInfo() {
-            return new ClassInfo(name, superName, interfaces, access, fields, methods);
+            return new ClassInfo(name, superName, interfaces, access, fields, methods, abcCounter.metrics());
         }
     }
 }
