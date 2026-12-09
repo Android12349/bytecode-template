@@ -1,5 +1,7 @@
 package org.example;
 
+import org.objectweb.asm.Opcodes;
+
 import java.util.List;
 
 public record ClassInfo(
@@ -14,6 +16,10 @@ public record ClassInfo(
         interfaces = List.copyOf(interfaces);
         fields = List.copyOf(fields);
         methods = List.copyOf(methods);
+    }
+
+    public boolean isInterface() {
+        return (access & Opcodes.ACC_INTERFACE) != 0;
     }
 
     public record Member(String name, String descriptor, int access) {
