@@ -1,0 +1,148 @@
+{
+  "inputJar": "src\\main\\resources\\sample.jar",
+  "project": {
+    "classCount": 8,
+    "maxInheritanceDepth": 1,
+    "averageInheritanceDepth": 0.625,
+    "averageFieldCount": 0.875,
+    "averageOverriddenMethodCount": 0.75,
+    "abc": {
+      "assignments": 6,
+      "branches": 35,
+      "conditions": 7,
+      "value": 36.193922141707716
+    }
+  },
+  "types": {
+    "Abstract": {
+      "kind": "interface",
+      "abc": {
+        "assignments": 0,
+        "branches": 0,
+        "conditions": 0,
+        "value": 0.0
+      }
+    },
+    "P3": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 1,
+        "fieldCount": 1,
+        "overriddenMethodCount": 1
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 3,
+        "conditions": 0,
+        "value": 3.0
+      }
+    },
+    "AKt": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 0,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 6,
+        "branches": 20,
+        "conditions": 7,
+        "value": 22.02271554554524
+      }
+    },
+    "P2": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 1,
+        "fieldCount": 1,
+        "overriddenMethodCount": 1
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 3,
+        "conditions": 0,
+        "value": 3.0
+      }
+    },
+    "P1": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 1,
+        "fieldCount": 1,
+        "overriddenMethodCount": 1
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 3,
+        "conditions": 0,
+        "value": 3.0
+      }
+    },
+    "Point": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 1,
+        "fieldCount": 1,
+        "overriddenMethodCount": 1
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 1,
+        "conditions": 0,
+        "value": 1.0
+      }
+    },
+    "P4": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 1,
+        "fieldCount": 1,
+        "overriddenMethodCount": 1
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 3,
+        "conditions": 0,
+        "value": 3.0
+      }
+    },
+    "YImpl": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 1,
+        "overriddenMethodCount": 1
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 1,
+        "conditions": 0,
+        "value": 1.0
+      }
+    },
+    "Y": {
+      "kind": "interface",
+      "abc": {
+        "assignments": 0,
+        "branches": 0,
+        "conditions": 0,
+        "value": 0.0
+      }
+    },
+    "X": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 1,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 1,
+        "conditions": 0,
+        "value": 1.0
+      }
+    }
+  }
+}

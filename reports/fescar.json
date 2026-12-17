@@ -1,0 +1,4363 @@
+{
+  "inputJar": "src\\main\\resources\\fescar.jar",
+  "project": {
+    "classCount": 275,
+    "maxInheritanceDepth": 4,
+    "averageInheritanceDepth": 0.5272727272727272,
+    "averageFieldCount": 3.1272727272727274,
+    "averageOverriddenMethodCount": 1.28,
+    "abc": {
+      "assignments": 1655,
+      "branches": 7437,
+      "conditions": 1049,
+      "value": 7690.7993732771365
+    }
+  },
+  "types": {
+    "com/alibaba/fescar/core/message/CodecTest": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 0,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 6,
+        "branches": 12,
+        "conditions": 0,
+        "value": 13.416407864998739
+      }
+    },
+    "com/alibaba/fescar/core/rpc/netty/TmRpcClientTest": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 0,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 1,
+        "conditions": 0,
+        "value": 1.0
+      }
+    },
+    "com/alibaba/fescar/core/rpc/netty/NettyBaseConfigTest": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 0,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 1,
+        "branches": 3,
+        "conditions": 0,
+        "value": 3.1622776601683795
+      }
+    },
+    "com/alibaba/fescar/core/context/RootContext": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 3,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 1,
+        "branches": 21,
+        "conditions": 4,
+        "value": 21.400934559032695
+      }
+    },
+    "com/alibaba/fescar/core/context/ThreadLocalContextCore": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 1,
+        "overriddenMethodCount": 3
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 8,
+        "conditions": 0,
+        "value": 8.0
+      }
+    },
+    "com/alibaba/fescar/core/context/ContextCoreLoader$ContextCoreHolder": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 1,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 2,
+        "branches": 3,
+        "conditions": 1,
+        "value": 3.7416573867739413
+      }
+    },
+    "com/alibaba/fescar/core/context/ContextCoreLoader": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 0,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 2,
+        "conditions": 0,
+        "value": 2.0
+      }
+    },
+    "com/alibaba/fescar/core/context/ContextCore": {
+      "kind": "interface",
+      "abc": {
+        "assignments": 0,
+        "branches": 0,
+        "conditions": 0,
+        "value": 0.0
+      }
+    },
+    "com/alibaba/fescar/core/context/ThreadLocalContextCore$1": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 1,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 3,
+        "conditions": 0,
+        "value": 3.0
+      }
+    },
+    "com/alibaba/fescar/core/protocol/transaction/TCInboundHandler": {
+      "kind": "interface",
+      "abc": {
+        "assignments": 0,
+        "branches": 0,
+        "conditions": 0,
+        "value": 0.0
+      }
+    },
+    "com/alibaba/fescar/core/protocol/transaction/BranchRegisterRequest": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 3,
+        "fieldCount": 5,
+        "overriddenMethodCount": 4
+      },
+      "abc": {
+        "assignments": 8,
+        "branches": 28,
+        "conditions": 8,
+        "value": 30.199337741083
+      }
+    },
+    "com/alibaba/fescar/core/protocol/transaction/AbstractTransactionRequestToRM": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 2,
+        "fieldCount": 2,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 2,
+        "conditions": 0,
+        "value": 2.0
+      }
+    },
+    "com/alibaba/fescar/core/protocol/transaction/BranchRegisterResponse": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 3,
+        "fieldCount": 3,
+        "overriddenMethodCount": 3
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 7,
+        "conditions": 0,
+        "value": 7.0
+      }
+    },
+    "com/alibaba/fescar/core/protocol/transaction/AbstractGlobalEndRequest": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 3,
+        "fieldCount": 2,
+        "overriddenMethodCount": 2
+      },
+      "abc": {
+        "assignments": 5,
+        "branches": 15,
+        "conditions": 3,
+        "value": 16.09347693943108
+      }
+    },
+    "com/alibaba/fescar/core/protocol/transaction/GlobalCommitResponse": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 4,
+        "fieldCount": 0,
+        "overriddenMethodCount": 1
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 1,
+        "conditions": 0,
+        "value": 1.0
+      }
+    },
+    "com/alibaba/fescar/core/protocol/transaction/GlobalStatusResponse": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 4,
+        "fieldCount": 0,
+        "overriddenMethodCount": 1
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 1,
+        "conditions": 0,
+        "value": 1.0
+      }
+    },
+    "com/alibaba/fescar/core/protocol/transaction/AbstractTransactionResponse": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 2,
+        "fieldCount": 1,
+        "overriddenMethodCount": 3
+      },
+      "abc": {
+        "assignments": 1,
+        "branches": 10,
+        "conditions": 1,
+        "value": 10.099504938362077
+      }
+    },
+    "com/alibaba/fescar/core/protocol/transaction/BranchReportRequest": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 3,
+        "fieldCount": 5,
+        "overriddenMethodCount": 4
+      },
+      "abc": {
+        "assignments": 8,
+        "branches": 28,
+        "conditions": 8,
+        "value": 30.199337741083
+      }
+    },
+    "com/alibaba/fescar/core/protocol/transaction/AbstractGlobalEndResponse": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 3,
+        "fieldCount": 1,
+        "overriddenMethodCount": 2
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 7,
+        "conditions": 0,
+        "value": 7.0
+      }
+    },
+    "com/alibaba/fescar/core/protocol/transaction/AbstractBranchEndResponse": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 3,
+        "fieldCount": 1,
+        "overriddenMethodCount": 3
+      },
+      "abc": {
+        "assignments": 1,
+        "branches": 10,
+        "conditions": 1,
+        "value": 10.099504938362077
+      }
+    },
+    "com/alibaba/fescar/core/protocol/transaction/GlobalStatusRequest": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 4,
+        "fieldCount": 0,
+        "overriddenMethodCount": 2
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 2,
+        "conditions": 0,
+        "value": 2.0
+      }
+    },
+    "com/alibaba/fescar/core/protocol/transaction/GlobalCommitRequest": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 4,
+        "fieldCount": 0,
+        "overriddenMethodCount": 2
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 2,
+        "conditions": 0,
+        "value": 2.0
+      }
+    },
+    "com/alibaba/fescar/core/protocol/transaction/BranchRollbackResponse": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 4,
+        "fieldCount": 0,
+        "overriddenMethodCount": 1
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 1,
+        "conditions": 0,
+        "value": 1.0
+      }
+    },
+    "com/alibaba/fescar/core/protocol/transaction/RMInboundHandler": {
+      "kind": "interface",
+      "abc": {
+        "assignments": 0,
+        "branches": 0,
+        "conditions": 0,
+        "value": 0.0
+      }
+    },
+    "com/alibaba/fescar/core/protocol/transaction/GlobalLockQueryResponse": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 3,
+        "fieldCount": 1,
+        "overriddenMethodCount": 3
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 5,
+        "conditions": 2,
+        "value": 5.385164807134504
+      }
+    },
+    "com/alibaba/fescar/core/protocol/transaction/GlobalRollbackRequest": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 4,
+        "fieldCount": 0,
+        "overriddenMethodCount": 2
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 2,
+        "conditions": 0,
+        "value": 2.0
+      }
+    },
+    "com/alibaba/fescar/core/protocol/transaction/BranchCommitRequest": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 4,
+        "fieldCount": 0,
+        "overriddenMethodCount": 2
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 2,
+        "conditions": 0,
+        "value": 2.0
+      }
+    },
+    "com/alibaba/fescar/core/protocol/transaction/AbstractTransactionRequest": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 1,
+        "fieldCount": 1,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 2,
+        "conditions": 0,
+        "value": 2.0
+      }
+    },
+    "com/alibaba/fescar/core/protocol/transaction/BranchRollbackRequest": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 4,
+        "fieldCount": 0,
+        "overriddenMethodCount": 2
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 2,
+        "conditions": 0,
+        "value": 2.0
+      }
+    },
+    "com/alibaba/fescar/core/protocol/transaction/GlobalRollbackResponse": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 4,
+        "fieldCount": 0,
+        "overriddenMethodCount": 1
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 1,
+        "conditions": 0,
+        "value": 1.0
+      }
+    },
+    "com/alibaba/fescar/core/protocol/transaction/BranchReportResponse": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 3,
+        "fieldCount": 0,
+        "overriddenMethodCount": 1
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 1,
+        "conditions": 0,
+        "value": 1.0
+      }
+    },
+    "com/alibaba/fescar/core/protocol/transaction/GlobalBeginResponse": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 3,
+        "fieldCount": 3,
+        "overriddenMethodCount": 3
+      },
+      "abc": {
+        "assignments": 6,
+        "branches": 19,
+        "conditions": 6,
+        "value": 20.808652046684813
+      }
+    },
+    "com/alibaba/fescar/core/protocol/transaction/GlobalLockQueryRequest": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 4,
+        "fieldCount": 0,
+        "overriddenMethodCount": 2
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 2,
+        "conditions": 0,
+        "value": 2.0
+      }
+    },
+    "com/alibaba/fescar/core/protocol/transaction/AbstractBranchEndRequest": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 3,
+        "fieldCount": 6,
+        "overriddenMethodCount": 2
+      },
+      "abc": {
+        "assignments": 16,
+        "branches": 36,
+        "conditions": 14,
+        "value": 41.80908992073375
+      }
+    },
+    "com/alibaba/fescar/core/protocol/transaction/AbstractTransactionRequestToTC": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 2,
+        "fieldCount": 2,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 2,
+        "conditions": 0,
+        "value": 2.0
+      }
+    },
+    "com/alibaba/fescar/core/protocol/transaction/BranchCommitResponse": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 4,
+        "fieldCount": 0,
+        "overriddenMethodCount": 1
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 1,
+        "conditions": 0,
+        "value": 1.0
+      }
+    },
+    "com/alibaba/fescar/core/protocol/transaction/GlobalBeginRequest": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 3,
+        "fieldCount": 3,
+        "overriddenMethodCount": 4
+      },
+      "abc": {
+        "assignments": 5,
+        "branches": 16,
+        "conditions": 3,
+        "value": 17.029386365926403
+      }
+    },
+    "com/alibaba/fescar/core/protocol/AbstractIdentifyResponse": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 2,
+        "fieldCount": 3,
+        "overriddenMethodCount": 2
+      },
+      "abc": {
+        "assignments": 4,
+        "branches": 12,
+        "conditions": 7,
+        "value": 14.45683229480096
+      }
+    },
+    "com/alibaba/fescar/core/protocol/AbstractMessage": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 27,
+        "overriddenMethodCount": 1
+      },
+      "abc": {
+        "assignments": 16,
+        "branches": 38,
+        "conditions": 7,
+        "value": 41.82104733265297
+      }
+    },
+    "com/alibaba/fescar/core/protocol/RegisterRMRequest": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 2,
+        "fieldCount": 2,
+        "overriddenMethodCount": 3
+      },
+      "abc": {
+        "assignments": 17,
+        "branches": 40,
+        "conditions": 13,
+        "value": 45.36518488885502
+      }
+    },
+    "com/alibaba/fescar/core/protocol/MergeResultMessage": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 1,
+        "fieldCount": 3,
+        "overriddenMethodCount": 3
+      },
+      "abc": {
+        "assignments": 21,
+        "branches": 34,
+        "conditions": 7,
+        "value": 40.570925550201586
+      }
+    },
+    "com/alibaba/fescar/core/protocol/MessageFuture": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 6,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 1,
+        "branches": 15,
+        "conditions": 5,
+        "value": 15.84297951775486
+      }
+    },
+    "com/alibaba/fescar/core/protocol/Version": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 2,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 8,
+        "conditions": 0,
+        "value": 8.0
+      }
+    },
+    "com/alibaba/fescar/core/protocol/AbstractResultMessage": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 1,
+        "fieldCount": 4,
+        "overriddenMethodCount": 3
+      },
+      "abc": {
+        "assignments": 11,
+        "branches": 40,
+        "conditions": 13,
+        "value": 43.474130238568314
+      }
+    },
+    "com/alibaba/fescar/core/protocol/MergedWarpMessage": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 1,
+        "fieldCount": 4,
+        "overriddenMethodCount": 3
+      },
+      "abc": {
+        "assignments": 18,
+        "branches": 47,
+        "conditions": 7,
+        "value": 50.813384063650005
+      }
+    },
+    "com/alibaba/fescar/core/protocol/MessageCodec": {
+      "kind": "interface",
+      "abc": {
+        "assignments": 0,
+        "branches": 0,
+        "conditions": 0,
+        "value": 0.0
+      }
+    },
+    "com/alibaba/fescar/core/protocol/UncompatibleVersionException": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 0,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 1,
+        "conditions": 0,
+        "value": 1.0
+      }
+    },
+    "com/alibaba/fescar/core/protocol/AbstractIdentifyRequest": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 1,
+        "fieldCount": 6,
+        "overriddenMethodCount": 2
+      },
+      "abc": {
+        "assignments": 15,
+        "branches": 59,
+        "conditions": 14,
+        "value": 62.465990746965666
+      }
+    },
+    "com/alibaba/fescar/core/protocol/MergeMessage": {
+      "kind": "interface",
+      "abc": {
+        "assignments": 0,
+        "branches": 0,
+        "conditions": 0,
+        "value": 0.0
+      }
+    },
+    "com/alibaba/fescar/core/protocol/HeartbeatMessage": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 4,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 3,
+        "conditions": 1,
+        "value": 3.1622776601683795
+      }
+    },
+    "com/alibaba/fescar/core/protocol/RpcMessage": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 6,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 3,
+        "conditions": 0,
+        "value": 3.0
+      }
+    },
+    "com/alibaba/fescar/core/protocol/MergedMessage": {
+      "kind": "interface",
+      "abc": {
+        "assignments": 0,
+        "branches": 0,
+        "conditions": 0,
+        "value": 0.0
+      }
+    },
+    "com/alibaba/fescar/core/protocol/RegisterRMResponse": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 3,
+        "fieldCount": 1,
+        "overriddenMethodCount": 1
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 3,
+        "conditions": 0,
+        "value": 3.0
+      }
+    },
+    "com/alibaba/fescar/core/protocol/RegisterTMResponse": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 3,
+        "fieldCount": 1,
+        "overriddenMethodCount": 1
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 3,
+        "conditions": 0,
+        "value": 3.0
+      }
+    },
+    "com/alibaba/fescar/core/protocol/RegisterTMRequest": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 2,
+        "fieldCount": 1,
+        "overriddenMethodCount": 1
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 12,
+        "conditions": 0,
+        "value": 12.0
+      }
+    },
+    "com/alibaba/fescar/core/protocol/ResultCode": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 3,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 4,
+        "branches": 14,
+        "conditions": 2,
+        "value": 14.696938456699069
+      }
+    },
+    "com/alibaba/fescar/core/model/BranchStatus": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 12,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 4,
+        "branches": 23,
+        "conditions": 2,
+        "value": 23.430749027719962
+      }
+    },
+    "com/alibaba/fescar/core/model/ResourceManagerInbound": {
+      "kind": "interface",
+      "abc": {
+        "assignments": 0,
+        "branches": 0,
+        "conditions": 0,
+        "value": 0.0
+      }
+    },
+    "com/alibaba/fescar/core/model/GlobalStatus": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 16,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 4,
+        "branches": 27,
+        "conditions": 2,
+        "value": 27.367864366808018
+      }
+    },
+    "com/alibaba/fescar/core/model/BranchType": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 3,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 4,
+        "branches": 14,
+        "conditions": 2,
+        "value": 14.696938456699069
+      }
+    },
+    "com/alibaba/fescar/core/model/Resource": {
+      "kind": "interface",
+      "abc": {
+        "assignments": 0,
+        "branches": 0,
+        "conditions": 0,
+        "value": 0.0
+      }
+    },
+    "com/alibaba/fescar/core/model/ResourceManager": {
+      "kind": "interface",
+      "abc": {
+        "assignments": 0,
+        "branches": 0,
+        "conditions": 0,
+        "value": 0.0
+      }
+    },
+    "com/alibaba/fescar/core/model/TransactionManager": {
+      "kind": "interface",
+      "abc": {
+        "assignments": 0,
+        "branches": 0,
+        "conditions": 0,
+        "value": 0.0
+      }
+    },
+    "com/alibaba/fescar/core/model/ResourceManagerOutbound": {
+      "kind": "interface",
+      "abc": {
+        "assignments": 0,
+        "branches": 0,
+        "conditions": 0,
+        "value": 0.0
+      }
+    },
+    "com/alibaba/fescar/core/service/ServiceManagerStaticConfigImpl": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 2,
+        "overriddenMethodCount": 4
+      },
+      "abc": {
+        "assignments": 3,
+        "branches": 21,
+        "conditions": 5,
+        "value": 21.79449471770337
+      }
+    },
+    "com/alibaba/fescar/core/service/AddressWatcher": {
+      "kind": "interface",
+      "abc": {
+        "assignments": 0,
+        "branches": 0,
+        "conditions": 0,
+        "value": 0.0
+      }
+    },
+    "com/alibaba/fescar/core/service/ServiceManager": {
+      "kind": "interface",
+      "abc": {
+        "assignments": 0,
+        "branches": 0,
+        "conditions": 0,
+        "value": 0.0
+      }
+    },
+    "com/alibaba/fescar/core/service/ConfigurationKeys": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 9,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 1,
+        "conditions": 0,
+        "value": 1.0
+      }
+    },
+    "com/alibaba/fescar/core/rpc/ClientType": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 3,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 4,
+        "branches": 14,
+        "conditions": 2,
+        "value": 14.696938456699069
+      }
+    },
+    "com/alibaba/fescar/core/rpc/ServerMessageListener": {
+      "kind": "interface",
+      "abc": {
+        "assignments": 0,
+        "branches": 0,
+        "conditions": 0,
+        "value": 0.0
+      }
+    },
+    "com/alibaba/fescar/core/rpc/DefaultServerMessageListenerImpl$BatchLogRunnable": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 1,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 2,
+        "branches": 19,
+        "conditions": 3,
+        "value": 19.339079605813716
+      }
+    },
+    "com/alibaba/fescar/core/rpc/RemotingServer": {
+      "kind": "interface",
+      "abc": {
+        "assignments": 0,
+        "branches": 0,
+        "conditions": 0,
+        "value": 0.0
+      }
+    },
+    "com/alibaba/fescar/core/rpc/RpcContext": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 10,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 17,
+        "branches": 78,
+        "conditions": 17,
+        "value": 81.62107570964744
+      }
+    },
+    "com/alibaba/fescar/core/rpc/netty/TransportProtocolType": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 5,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 6,
+        "conditions": 0,
+        "value": 6.0
+      }
+    },
+    "com/alibaba/fescar/core/rpc/netty/RegisterCheckAuthHandler": {
+      "kind": "interface",
+      "abc": {
+        "assignments": 0,
+        "branches": 0,
+        "conditions": 0,
+        "value": 0.0
+      }
+    },
+    "com/alibaba/fescar/core/rpc/netty/NettyPoolableFactory": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 2,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 8,
+        "branches": 87,
+        "conditions": 18,
+        "value": 89.20201791439474
+      }
+    },
+    "com/alibaba/fescar/core/rpc/netty/RmRpcClient$1": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 1,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 2,
+        "conditions": 0,
+        "value": 2.0
+      }
+    },
+    "com/alibaba/fescar/core/rpc/netty/RpcServer": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 2,
+        "fieldCount": 4,
+        "overriddenMethodCount": 10
+      },
+      "abc": {
+        "assignments": 15,
+        "branches": 163,
+        "conditions": 26,
+        "value": 165.7407614318216
+      }
+    },
+    "com/alibaba/fescar/core/rpc/netty/NettyPoolKey$TransactionRole": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 5,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 6,
+        "conditions": 0,
+        "value": 6.0
+      }
+    },
+    "com/alibaba/fescar/core/rpc/netty/AbstractRpcRemotingClient": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 1,
+        "fieldCount": 15,
+        "overriddenMethodCount": 5
+      },
+      "abc": {
+        "assignments": 16,
+        "branches": 114,
+        "conditions": 21,
+        "value": 117.01709276853532
+      }
+    },
+    "com/alibaba/fescar/core/rpc/netty/AbstractRpcRemoting": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 15,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 29,
+        "branches": 212,
+        "conditions": 25,
+        "value": 215.42980295214494
+      }
+    },
+    "com/alibaba/fescar/core/rpc/netty/NettyServerConfig": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 1,
+        "fieldCount": 19,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 10,
+        "conditions": 3,
+        "value": 10.44030650891055
+      }
+    },
+    "com/alibaba/fescar/core/rpc/netty/NettyPoolKey": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 3,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 3,
+        "conditions": 0,
+        "value": 3.0
+      }
+    },
+    "com/alibaba/fescar/core/rpc/netty/AbstractRpcRemotingClient$MergedSendRunnable": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 1,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 17,
+        "branches": 59,
+        "conditions": 10,
+        "value": 62.20932405998316
+      }
+    },
+    "com/alibaba/fescar/core/rpc/netty/NettyBaseConfig": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 13,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 2,
+        "branches": 29,
+        "conditions": 11,
+        "value": 31.080540535840107
+      }
+    },
+    "com/alibaba/fescar/core/rpc/netty/ChannelEventListener": {
+      "kind": "interface",
+      "abc": {
+        "assignments": 0,
+        "branches": 0,
+        "conditions": 0,
+        "value": 0.0
+      }
+    },
+    "com/alibaba/fescar/core/rpc/netty/ChannelAuthHealthChecker$1": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 0,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 1,
+        "branches": 5,
+        "conditions": 1,
+        "value": 5.196152422706632
+      }
+    },
+    "com/alibaba/fescar/core/rpc/netty/TmRpcClient$1": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 1,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 1,
+        "branches": 5,
+        "conditions": 0,
+        "value": 5.0990195135927845
+      }
+    },
+    "com/alibaba/fescar/core/rpc/netty/NettyBaseConfig$WorkThreadMode": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 6,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 19,
+        "conditions": 4,
+        "value": 19.4164878389476
+      }
+    },
+    "com/alibaba/fescar/core/rpc/netty/NettyBaseConfig$1": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 1,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 2,
+        "branches": 3,
+        "conditions": 0,
+        "value": 3.605551275463989
+      }
+    },
+    "com/alibaba/fescar/core/rpc/netty/NettyClientConfig": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 1,
+        "fieldCount": 28,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 14,
+        "conditions": 2,
+        "value": 14.142135623730951
+      }
+    },
+    "com/alibaba/fescar/core/rpc/netty/AbstractRpcRemoting$2": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 2,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 1,
+        "branches": 10,
+        "conditions": 2,
+        "value": 10.246950765959598
+      }
+    },
+    "com/alibaba/fescar/core/rpc/netty/AbstractRpcRemotingClient$2": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 1,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 1,
+        "branches": 14,
+        "conditions": 1,
+        "value": 14.071247279470288
+      }
+    },
+    "com/alibaba/fescar/core/rpc/netty/DefaultChannelPoolHandler": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 1,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 2,
+        "conditions": 0,
+        "value": 2.0
+      }
+    },
+    "com/alibaba/fescar/core/rpc/netty/RmRpcClient": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 2,
+        "fieldCount": 16,
+        "overriddenMethodCount": 12
+      },
+      "abc": {
+        "assignments": 61,
+        "branches": 283,
+        "conditions": 49,
+        "value": 293.6170975948097
+      }
+    },
+    "com/alibaba/fescar/core/rpc/netty/RpcServerHandler": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 2,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 1,
+        "branches": 30,
+        "conditions": 4,
+        "value": 30.28200785945344
+      }
+    },
+    "com/alibaba/fescar/core/rpc/netty/AbstractRpcRemoting$4": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 3,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 1,
+        "branches": 7,
+        "conditions": 0,
+        "value": 7.0710678118654755
+      }
+    },
+    "com/alibaba/fescar/core/rpc/netty/RpcClientHandler": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 2,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 3,
+        "branches": 26,
+        "conditions": 0,
+        "value": 26.1725046566048
+      }
+    },
+    "com/alibaba/fescar/core/rpc/netty/RmMessageListener": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 2,
+        "overriddenMethodCount": 1
+      },
+      "abc": {
+        "assignments": 6,
+        "branches": 27,
+        "conditions": 4,
+        "value": 27.94637722496424
+      }
+    },
+    "com/alibaba/fescar/core/rpc/netty/RpcEventLoopGroup": {
+      "kind": "interface",
+      "abc": {
+        "assignments": 0,
+        "branches": 0,
+        "conditions": 0,
+        "value": 0.0
+      }
+    },
+    "com/alibaba/fescar/core/rpc/netty/ChannelAuthHealthChecker": {
+      "kind": "interface",
+      "abc": {
+        "assignments": 0,
+        "branches": 1,
+        "conditions": 0,
+        "value": 1.0
+      }
+    },
+    "com/alibaba/fescar/core/rpc/netty/AbstractRpcRemoting$1": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 1,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 5,
+        "branches": 28,
+        "conditions": 4,
+        "value": 28.722813232690143
+      }
+    },
+    "com/alibaba/fescar/core/rpc/netty/TmRpcClient": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 2,
+        "fieldCount": 16,
+        "overriddenMethodCount": 12
+      },
+      "abc": {
+        "assignments": 40,
+        "branches": 219,
+        "conditions": 37,
+        "value": 225.67675999092154
+      }
+    },
+    "com/alibaba/fescar/core/rpc/netty/RegisterMsgListener": {
+      "kind": "interface",
+      "abc": {
+        "assignments": 0,
+        "branches": 0,
+        "conditions": 0,
+        "value": 0.0
+      }
+    },
+    "com/alibaba/fescar/core/rpc/netty/AbstractRpcRemotingServer": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 1,
+        "fieldCount": 7,
+        "overriddenMethodCount": 3
+      },
+      "abc": {
+        "assignments": 3,
+        "branches": 78,
+        "conditions": 6,
+        "value": 78.28793010419933
+      }
+    },
+    "com/alibaba/fescar/core/rpc/netty/MessageCodecHandler": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 9,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 34,
+        "branches": 132,
+        "conditions": 32,
+        "value": 140.0142849854971
+      }
+    },
+    "com/alibaba/fescar/core/rpc/netty/AbstractRpcRemoting$3": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 3,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 1,
+        "branches": 7,
+        "conditions": 0,
+        "value": 7.0710678118654755
+      }
+    },
+    "com/alibaba/fescar/core/rpc/netty/AbstractRpcRemotingClient$1": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 1,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 1,
+        "branches": 12,
+        "conditions": 0,
+        "value": 12.041594578792296
+      }
+    },
+    "com/alibaba/fescar/core/rpc/netty/AbstractRpcRemotingServer$1": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 1,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 10,
+        "conditions": 1,
+        "value": 10.04987562112089
+      }
+    },
+    "com/alibaba/fescar/core/rpc/netty/AbstractRpcRemotingClient$1$1": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 1,
+        "fieldCount": 1,
+        "overriddenMethodCount": 1
+      },
+      "abc": {
+        "assignments": 1,
+        "branches": 15,
+        "conditions": 0,
+        "value": 15.033296378372908
+      }
+    },
+    "com/alibaba/fescar/core/rpc/netty/TransportServerType": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 4,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 5,
+        "conditions": 0,
+        "value": 5.0
+      }
+    },
+    "com/alibaba/fescar/core/rpc/ChannelManager": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 5,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 73,
+        "branches": 241,
+        "conditions": 54,
+        "value": 257.5383466592888
+      }
+    },
+    "com/alibaba/fescar/core/rpc/RemotingService": {
+      "kind": "interface",
+      "abc": {
+        "assignments": 0,
+        "branches": 0,
+        "conditions": 0,
+        "value": 0.0
+      }
+    },
+    "com/alibaba/fescar/core/rpc/ClientMessageListener": {
+      "kind": "interface",
+      "abc": {
+        "assignments": 0,
+        "branches": 0,
+        "conditions": 0,
+        "value": 0.0
+      }
+    },
+    "com/alibaba/fescar/core/rpc/DefaultServerMessageListenerImpl": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 9,
+        "overriddenMethodCount": 4
+      },
+      "abc": {
+        "assignments": 16,
+        "branches": 96,
+        "conditions": 14,
+        "value": 98.32598842625484
+      }
+    },
+    "com/alibaba/fescar/core/rpc/TransactionMessageHandler": {
+      "kind": "interface",
+      "abc": {
+        "assignments": 0,
+        "branches": 0,
+        "conditions": 0,
+        "value": 0.0
+      }
+    },
+    "com/alibaba/fescar/core/rpc/ServerMessageSender": {
+      "kind": "interface",
+      "abc": {
+        "assignments": 0,
+        "branches": 0,
+        "conditions": 0,
+        "value": 0.0
+      }
+    },
+    "com/alibaba/fescar/core/rpc/ClientMessageSender": {
+      "kind": "interface",
+      "abc": {
+        "assignments": 0,
+        "branches": 0,
+        "conditions": 0,
+        "value": 0.0
+      }
+    },
+    "com/alibaba/fescar/core/exception/AbstractExceptionHander$Callback": {
+      "kind": "interface",
+      "abc": {
+        "assignments": 0,
+        "branches": 0,
+        "conditions": 0,
+        "value": 0.0
+      }
+    },
+    "com/alibaba/fescar/core/exception/TransactionException": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 1,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 7,
+        "conditions": 0,
+        "value": 7.0
+      }
+    },
+    "com/alibaba/fescar/core/exception/TransactionExceptionCode": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 16,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 4,
+        "branches": 27,
+        "conditions": 2,
+        "value": 27.367864366808018
+      }
+    },
+    "com/alibaba/fescar/core/exception/AbstractExceptionHander": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 0,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 2,
+        "branches": 21,
+        "conditions": 0,
+        "value": 21.095023109728988
+      }
+    },
+    "com/alibaba/fescar/test/common/ApplicationKeeper$1": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 2,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 2,
+        "branches": 19,
+        "conditions": 0,
+        "value": 19.1049731745428
+      }
+    },
+    "com/alibaba/fescar/test/common/ApplicationKeeper": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 3,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 3,
+        "branches": 12,
+        "conditions": 0,
+        "value": 12.36931687685298
+      }
+    },
+    "com/alibaba/fescar/test/DataSourceBasicTest": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 0,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 4,
+        "branches": 13,
+        "conditions": 0,
+        "value": 13.601470508735444
+      }
+    },
+    "com/alibaba/fescar/test/client/AppTest": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 3,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 7,
+        "branches": 23,
+        "conditions": 2,
+        "value": 24.124676163629637
+      }
+    },
+    "com/alibaba/fescar/test/client/AppTest$1": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 1,
+        "overriddenMethodCount": 3
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 6,
+        "conditions": 0,
+        "value": 6.0
+      }
+    },
+    "com/alibaba/fescar/test/client/AppTest$MyBusinessException": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 1,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 1,
+        "conditions": 0,
+        "value": 1.0
+      }
+    },
+    "com/alibaba/fescar/test/DataSourceBasicTest$1": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 1,
+        "fieldCount": 0,
+        "overriddenMethodCount": 7
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 2,
+        "conditions": 0,
+        "value": 2.0
+      }
+    },
+    "com/alibaba/fescar/config/FileConfigurationTest": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 1,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 2,
+        "branches": 6,
+        "conditions": 0,
+        "value": 6.324555320336759
+      }
+    },
+    "com/alibaba/fescar/config/FileConfiguration": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 6,
+        "overriddenMethodCount": 21
+      },
+      "abc": {
+        "assignments": 7,
+        "branches": 49,
+        "conditions": 0,
+        "value": 49.49747468305833
+      }
+    },
+    "com/alibaba/fescar/config/ConfigFuture": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 9,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 2,
+        "branches": 29,
+        "conditions": 6,
+        "value": 29.68164415931166
+      }
+    },
+    "com/alibaba/fescar/config/ConfigurationFactory": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 1,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 2,
+        "conditions": 0,
+        "value": 2.0
+      }
+    },
+    "com/alibaba/fescar/config/ConfigChangeListener": {
+      "kind": "interface",
+      "abc": {
+        "assignments": 0,
+        "branches": 0,
+        "conditions": 0,
+        "value": 0.0
+      }
+    },
+    "com/alibaba/fescar/config/FileConfiguration$ConfigOperateRunnable": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 2,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 2,
+        "branches": 19,
+        "conditions": 8,
+        "value": 20.71231517720798
+      }
+    },
+    "com/alibaba/fescar/config/Configuration": {
+      "kind": "interface",
+      "abc": {
+        "assignments": 0,
+        "branches": 0,
+        "conditions": 0,
+        "value": 0.0
+      }
+    },
+    "com/alibaba/fescar/config/ConfigFuture$ConfigOperation": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 5,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 7,
+        "conditions": 0,
+        "value": 7.0
+      }
+    },
+    "ServerTest": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 1,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 1,
+        "branches": 10,
+        "conditions": 0,
+        "value": 10.04987562112089
+      }
+    },
+    "WriteStoreTest": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 5,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 19,
+        "branches": 99,
+        "conditions": 9,
+        "value": 101.20770721639731
+      }
+    },
+    "WriteStoreTest$1": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 0,
+        "overriddenMethodCount": 16
+      },
+      "abc": {
+        "assignments": 8,
+        "branches": 17,
+        "conditions": 1,
+        "value": 18.81488772222678
+      }
+    },
+    "com/alibaba/fescar/server/coordinator/DefaultCoordinator$2": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 1,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 1,
+        "branches": 4,
+        "conditions": 0,
+        "value": 4.123105625617661
+      }
+    },
+    "com/alibaba/fescar/server/coordinator/DefaultCoordinator$4": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 1,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 1,
+        "branches": 4,
+        "conditions": 0,
+        "value": 4.123105625617661
+      }
+    },
+    "com/alibaba/fescar/server/coordinator/DefaultCoordinator": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 2,
+        "fieldCount": 7,
+        "overriddenMethodCount": 11
+      },
+      "abc": {
+        "assignments": 28,
+        "branches": 220,
+        "conditions": 13,
+        "value": 222.15535104966526
+      }
+    },
+    "com/alibaba/fescar/server/coordinator/DefaultCoordinator$3": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 1,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 1,
+        "branches": 4,
+        "conditions": 0,
+        "value": 4.123105625617661
+      }
+    },
+    "com/alibaba/fescar/server/coordinator/CoreFactory$SingletonHolder": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 1,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 2,
+        "conditions": 0,
+        "value": 2.0
+      }
+    },
+    "com/alibaba/fescar/server/coordinator/DefaultCoordinator$1": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 1,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 1,
+        "branches": 4,
+        "conditions": 0,
+        "value": 4.123105625617661
+      }
+    },
+    "com/alibaba/fescar/server/coordinator/Core": {
+      "kind": "interface",
+      "abc": {
+        "assignments": 0,
+        "branches": 0,
+        "conditions": 0,
+        "value": 0.0
+      }
+    },
+    "com/alibaba/fescar/server/coordinator/DefaultCore": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 3,
+        "overriddenMethodCount": 10
+      },
+      "abc": {
+        "assignments": 25,
+        "branches": 236,
+        "conditions": 30,
+        "value": 239.2091135387613
+      }
+    },
+    "com/alibaba/fescar/server/coordinator/DefaultCore$1": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 1,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 4,
+        "branches": 5,
+        "conditions": 0,
+        "value": 6.4031242374328485
+      }
+    },
+    "com/alibaba/fescar/server/coordinator/CoreFactory": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 0,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 3,
+        "conditions": 0,
+        "value": 3.0
+      }
+    },
+    "com/alibaba/fescar/server/lock/DefaultLockManagerImpl": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 3,
+        "overriddenMethodCount": 2
+      },
+      "abc": {
+        "assignments": 46,
+        "branches": 80,
+        "conditions": 17,
+        "value": 93.83496150156401
+      }
+    },
+    "com/alibaba/fescar/server/lock/LockManagerFactory$SingletonHolder": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 1,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 2,
+        "conditions": 0,
+        "value": 2.0
+      }
+    },
+    "com/alibaba/fescar/server/lock/LockManager": {
+      "kind": "interface",
+      "abc": {
+        "assignments": 0,
+        "branches": 0,
+        "conditions": 0,
+        "value": 0.0
+      }
+    },
+    "com/alibaba/fescar/server/lock/LockManagerFactory": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 0,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 3,
+        "conditions": 0,
+        "value": 3.0
+      }
+    },
+    "com/alibaba/fescar/server/Server": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 1,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 5,
+        "branches": 19,
+        "conditions": 2,
+        "value": 19.748417658131498
+      }
+    },
+    "com/alibaba/fescar/server/AbstractTCInboundHandler$5": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 2,
+        "overriddenMethodCount": 1
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 3,
+        "conditions": 0,
+        "value": 3.0
+      }
+    },
+    "com/alibaba/fescar/server/AbstractTCInboundHandler$7": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 2,
+        "overriddenMethodCount": 1
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 3,
+        "conditions": 0,
+        "value": 3.0
+      }
+    },
+    "com/alibaba/fescar/server/AbstractTCInboundHandler$3": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 2,
+        "overriddenMethodCount": 1
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 3,
+        "conditions": 0,
+        "value": 3.0
+      }
+    },
+    "com/alibaba/fescar/server/AbstractTCInboundHandler$1": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 2,
+        "overriddenMethodCount": 1
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 3,
+        "conditions": 0,
+        "value": 3.0
+      }
+    },
+    "com/alibaba/fescar/server/AbstractTCInboundHandler$6": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 2,
+        "overriddenMethodCount": 1
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 3,
+        "conditions": 0,
+        "value": 3.0
+      }
+    },
+    "com/alibaba/fescar/server/AbstractTCInboundHandler$4": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 2,
+        "overriddenMethodCount": 1
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 3,
+        "conditions": 0,
+        "value": 3.0
+      }
+    },
+    "com/alibaba/fescar/server/UUIDGenerator": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 2,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 10,
+        "branches": 14,
+        "conditions": 2,
+        "value": 17.320508075688775
+      }
+    },
+    "com/alibaba/fescar/server/AbstractTCInboundHandler": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 1,
+        "fieldCount": 0,
+        "overriddenMethodCount": 7
+      },
+      "abc": {
+        "assignments": 7,
+        "branches": 22,
+        "conditions": 0,
+        "value": 23.08679276123039
+      }
+    },
+    "com/alibaba/fescar/server/AbstractTCInboundHandler$2": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 2,
+        "overriddenMethodCount": 1
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 3,
+        "conditions": 0,
+        "value": 3.0
+      }
+    },
+    "com/alibaba/fescar/server/store/FileTransactionStoreManager$WriteDataFileRunnable": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 1,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 20,
+        "branches": 103,
+        "conditions": 16,
+        "value": 106.13670430157515
+      }
+    },
+    "com/alibaba/fescar/server/store/TransactionWriteFuture": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 9,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 1,
+        "branches": 27,
+        "conditions": 5,
+        "value": 27.477263328068172
+      }
+    },
+    "com/alibaba/fescar/server/store/TransactionStoreManager": {
+      "kind": "interface",
+      "abc": {
+        "assignments": 0,
+        "branches": 0,
+        "conditions": 0,
+        "value": 0.0
+      }
+    },
+    "com/alibaba/fescar/server/store/TransactionWriteStore$1": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 1,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 6,
+        "branches": 7,
+        "conditions": 0,
+        "value": 9.219544457292887
+      }
+    },
+    "com/alibaba/fescar/server/store/TransactionWriteStore": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 2,
+        "overriddenMethodCount": 2
+      },
+      "abc": {
+        "assignments": 12,
+        "branches": 17,
+        "conditions": 1,
+        "value": 20.83266665599966
+      }
+    },
+    "com/alibaba/fescar/server/store/FileTransactionStoreManager": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 28,
+        "overriddenMethodCount": 4
+      },
+      "abc": {
+        "assignments": 46,
+        "branches": 130,
+        "conditions": 22,
+        "value": 139.64240043768942
+      }
+    },
+    "com/alibaba/fescar/server/store/TransactionStoreManager$LogOperation": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 8,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 7,
+        "branches": 9,
+        "conditions": 1,
+        "value": 11.445523142259598
+      }
+    },
+    "com/alibaba/fescar/server/store/SessionStorable": {
+      "kind": "interface",
+      "abc": {
+        "assignments": 0,
+        "branches": 0,
+        "conditions": 0,
+        "value": 0.0
+      }
+    },
+    "com/alibaba/fescar/server/session/GlobalSession": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 10,
+        "overriddenMethodCount": 10
+      },
+      "abc": {
+        "assignments": 37,
+        "branches": 99,
+        "conditions": 21,
+        "value": 107.75435026020992
+      }
+    },
+    "com/alibaba/fescar/server/session/SessionHolder": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 8,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 1,
+        "branches": 20,
+        "conditions": 6,
+        "value": 20.904544960366874
+      }
+    },
+    "com/alibaba/fescar/server/session/DefaultSessionManager$1": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 1,
+        "overriddenMethodCount": 4
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 1,
+        "conditions": 0,
+        "value": 1.0
+      }
+    },
+    "com/alibaba/fescar/server/session/Lockable": {
+      "kind": "interface",
+      "abc": {
+        "assignments": 0,
+        "branches": 0,
+        "conditions": 0,
+        "value": 0.0
+      }
+    },
+    "com/alibaba/fescar/server/session/SessionCondition": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 2,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 1,
+        "conditions": 0,
+        "value": 1.0
+      }
+    },
+    "com/alibaba/fescar/server/session/AbstractSessionManager": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 4,
+        "overriddenMethodCount": 16
+      },
+      "abc": {
+        "assignments": 3,
+        "branches": 95,
+        "conditions": 9,
+        "value": 95.4725091322104
+      }
+    },
+    "com/alibaba/fescar/server/session/FileBasedSessionManager": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 1,
+        "fieldCount": 0,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 6,
+        "conditions": 0,
+        "value": 6.0
+      }
+    },
+    "com/alibaba/fescar/server/session/BranchSession": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 12,
+        "overriddenMethodCount": 4
+      },
+      "abc": {
+        "assignments": 40,
+        "branches": 101,
+        "conditions": 22,
+        "value": 110.83771921146699
+      }
+    },
+    "com/alibaba/fescar/server/session/DefaultSessionManager": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 1,
+        "fieldCount": 0,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 2,
+        "conditions": 0,
+        "value": 2.0
+      }
+    },
+    "com/alibaba/fescar/server/session/SessionManager": {
+      "kind": "interface",
+      "abc": {
+        "assignments": 0,
+        "branches": 0,
+        "conditions": 0,
+        "value": 0.0
+      }
+    },
+    "com/alibaba/fescar/server/session/SessionLifecycle": {
+      "kind": "interface",
+      "abc": {
+        "assignments": 0,
+        "branches": 0,
+        "conditions": 0,
+        "value": 0.0
+      }
+    },
+    "com/alibaba/fescar/server/session/SessionLifecycleListener": {
+      "kind": "interface",
+      "abc": {
+        "assignments": 0,
+        "branches": 0,
+        "conditions": 0,
+        "value": 0.0
+      }
+    },
+    "com/alibaba/fescar/tm/api/APITest": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 0,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 2,
+        "branches": 5,
+        "conditions": 0,
+        "value": 5.385164807134504
+      }
+    },
+    "com/alibaba/fescar/tm/DefaultTransactionManager$SingletonHolder": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 1,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 2,
+        "conditions": 0,
+        "value": 2.0
+      }
+    },
+    "com/alibaba/fescar/tm/TMClient": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 0,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 1,
+        "branches": 3,
+        "conditions": 0,
+        "value": 3.1622776601683795
+      }
+    },
+    "com/alibaba/fescar/tm/api/FailureHandler": {
+      "kind": "interface",
+      "abc": {
+        "assignments": 0,
+        "branches": 0,
+        "conditions": 0,
+        "value": 0.0
+      }
+    },
+    "com/alibaba/fescar/tm/api/GlobalTransactionRole": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 3,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 5,
+        "conditions": 0,
+        "value": 5.0
+      }
+    },
+    "com/alibaba/fescar/tm/api/TransactionalExecutor$Code": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 5,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 7,
+        "conditions": 0,
+        "value": 7.0
+      }
+    },
+    "com/alibaba/fescar/tm/api/TransactionalExecutor": {
+      "kind": "interface",
+      "abc": {
+        "assignments": 0,
+        "branches": 0,
+        "conditions": 0,
+        "value": 0.0
+      }
+    },
+    "com/alibaba/fescar/tm/api/GlobalTransaction": {
+      "kind": "interface",
+      "abc": {
+        "assignments": 0,
+        "branches": 0,
+        "conditions": 0,
+        "value": 0.0
+      }
+    },
+    "com/alibaba/fescar/tm/api/TransactionalExecutor$ExecutionException": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 3,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 4,
+        "conditions": 0,
+        "value": 4.0
+      }
+    },
+    "com/alibaba/fescar/tm/api/GlobalTransactionContext": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 1,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 5,
+        "branches": 14,
+        "conditions": 3,
+        "value": 15.165750888103101
+      }
+    },
+    "com/alibaba/fescar/tm/api/DefaultGlobalTransaction": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 7,
+        "overriddenMethodCount": 7
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 28,
+        "conditions": 7,
+        "value": 28.861739379323623
+      }
+    },
+    "com/alibaba/fescar/tm/api/TransactionalTemplate": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 0,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 7,
+        "branches": 12,
+        "conditions": 0,
+        "value": 13.892443989449804
+      }
+    },
+    "com/alibaba/fescar/tm/api/DefaultFailureHandlerImpl": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 1,
+        "overriddenMethodCount": 3
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 17,
+        "conditions": 0,
+        "value": 17.0
+      }
+    },
+    "com/alibaba/fescar/tm/DefaultTransactionManager": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 0,
+        "overriddenMethodCount": 4
+      },
+      "abc": {
+        "assignments": 12,
+        "branches": 26,
+        "conditions": 0,
+        "value": 28.635642126552707
+      }
+    },
+    "com/alibaba/fescar/tm/DefaultTransactionManager$1": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 0,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 0,
+        "conditions": 0,
+        "value": 0.0
+      }
+    },
+    "com/alibaba/fescar/common/XID": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 2,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 2,
+        "branches": 13,
+        "conditions": 2,
+        "value": 13.30413469565007
+      }
+    },
+    "com/alibaba/fescar/common/Constants": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 4,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 1,
+        "conditions": 0,
+        "value": 1.0
+      }
+    },
+    "com/alibaba/fescar/common/util/BlobUtils": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 0,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 6,
+        "branches": 13,
+        "conditions": 3,
+        "value": 14.628738838327793
+      }
+    },
+    "com/alibaba/fescar/common/util/StringUtils": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 0,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 3,
+        "branches": 11,
+        "conditions": 5,
+        "value": 12.449899597988733
+      }
+    },
+    "com/alibaba/fescar/common/util/NetUtil": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 5,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 28,
+        "branches": 77,
+        "conditions": 16,
+        "value": 83.48053665376139
+      }
+    },
+    "com/alibaba/fescar/common/loader/EnhancedServiceNotFoundException": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 1,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 15,
+        "conditions": 0,
+        "value": 15.0
+      }
+    },
+    "com/alibaba/fescar/common/loader/LoadLevel": {
+      "kind": "interface",
+      "abc": {
+        "assignments": 0,
+        "branches": 0,
+        "conditions": 0,
+        "value": 0.0
+      }
+    },
+    "com/alibaba/fescar/common/loader/EnhancedServiceLoader": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 4,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 35,
+        "branches": 102,
+        "conditions": 21,
+        "value": 109.86355173577815
+      }
+    },
+    "com/alibaba/fescar/common/loader/EnhancedServiceLoader$1": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 0,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 6,
+        "branches": 11,
+        "conditions": 2,
+        "value": 12.68857754044952
+      }
+    },
+    "com/alibaba/fescar/common/thread/NamedThreadFactory": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 4,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 3,
+        "branches": 18,
+        "conditions": 2,
+        "value": 18.35755975068582
+      }
+    },
+    "com/alibaba/fescar/common/exception/NotSupportYetException": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 0,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 4,
+        "conditions": 0,
+        "value": 4.0
+      }
+    },
+    "com/alibaba/fescar/common/exception/FrameworkException": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 3,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 17,
+        "conditions": 2,
+        "value": 17.11724276862369
+      }
+    },
+    "com/alibaba/fescar/common/exception/FrameworkErrorCode": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 21,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 21,
+        "conditions": 0,
+        "value": 21.0
+      }
+    },
+    "com/alibaba/fescar/common/exception/ShouldNeverHappenException": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 0,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 4,
+        "conditions": 0,
+        "value": 4.0
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/undo/UndoExecutorTest$MockConnection": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 0,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 2,
+        "conditions": 0,
+        "value": 2.0
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/undo/UndoExecutorTest$MockConnection$1": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 1,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 1,
+        "conditions": 0,
+        "value": 1.0
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/undo/BranchUndoLogTest": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 0,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 10,
+        "branches": 41,
+        "conditions": 0,
+        "value": 42.20189569201838
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/undo/UndoExecutorTest": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 0,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 42,
+        "branches": 164,
+        "conditions": 0,
+        "value": 169.29264603047588
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/undo/UndoExecutorTest$MockTableMeta": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 1,
+        "fieldCount": 1,
+        "overriddenMethodCount": 2
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 3,
+        "conditions": 0,
+        "value": 3.0
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/PreparedStatementProxy$2": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 1,
+        "overriddenMethodCount": 1
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 3,
+        "conditions": 0,
+        "value": 3.0
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/StatementProxy$2": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 1,
+        "overriddenMethodCount": 1
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 4,
+        "conditions": 0,
+        "value": 4.0
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/ParametersHolder": {
+      "kind": "interface",
+      "abc": {
+        "assignments": 0,
+        "branches": 0,
+        "conditions": 0,
+        "value": 0.0
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/PreparedStatementProxy": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 3,
+        "fieldCount": 0,
+        "overriddenMethodCount": 1
+      },
+      "abc": {
+        "assignments": 2,
+        "branches": 13,
+        "conditions": 1,
+        "value": 13.19090595827292
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/DataSourceManager": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 2,
+        "overriddenMethodCount": 8
+      },
+      "abc": {
+        "assignments": 15,
+        "branches": 77,
+        "conditions": 5,
+        "value": 78.60661549767933
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/AsyncWorker$Phase2Context": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 4,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 1,
+        "conditions": 0,
+        "value": 1.0
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/PreparedStatementProxy$3": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 1,
+        "overriddenMethodCount": 1
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 4,
+        "conditions": 0,
+        "value": 4.0
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/DataSourceProxy": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 1,
+        "fieldCount": 2,
+        "overriddenMethodCount": 2
+      },
+      "abc": {
+        "assignments": 2,
+        "branches": 17,
+        "conditions": 1,
+        "value": 17.146428199482248
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/AbstractConnectionProxy": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 3,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 9,
+        "branches": 66,
+        "conditions": 0,
+        "value": 66.61080993352356
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/PreparedStatementProxy$1": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 1,
+        "overriddenMethodCount": 1
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 4,
+        "conditions": 0,
+        "value": 4.0
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/StatementProxy$1": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 1,
+        "overriddenMethodCount": 1
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 3,
+        "conditions": 0,
+        "value": 3.0
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/AbstractStatementProxy": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 3,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 39,
+        "conditions": 1,
+        "value": 39.01281840626232
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/ConnectionProxy": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 1,
+        "fieldCount": 2,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 20,
+        "branches": 94,
+        "conditions": 16,
+        "value": 97.4268956705488
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/undo/AbstractUndoExecutor": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 1,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 14,
+        "branches": 28,
+        "conditions": 5,
+        "value": 31.701734968294716
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/undo/UndoLogManager": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 5,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 28,
+        "branches": 91,
+        "conditions": 14,
+        "value": 96.23408959407264
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/undo/UndoExecutorFactory$1": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 1,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 3,
+        "branches": 4,
+        "conditions": 0,
+        "value": 5.0
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/undo/SQLUndoLog": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 4,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 3,
+        "conditions": 2,
+        "value": 3.605551275463989
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/undo/UndoLogParserFactory$SingletonHolder": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 1,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 2,
+        "conditions": 0,
+        "value": 2.0
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/undo/BranchUndoLog": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 3,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 1,
+        "conditions": 0,
+        "value": 1.0
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/undo/mysql/MySQLUndoUpdateExecutor": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 1,
+        "fieldCount": 0,
+        "overriddenMethodCount": 2
+      },
+      "abc": {
+        "assignments": 9,
+        "branches": 35,
+        "conditions": 5,
+        "value": 36.4828726939094
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/undo/mysql/MySQLUndoInsertExecutor": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 1,
+        "fieldCount": 0,
+        "overriddenMethodCount": 3
+      },
+      "abc": {
+        "assignments": 8,
+        "branches": 30,
+        "conditions": 4,
+        "value": 31.304951684997057
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/undo/mysql/MySQLUndoDeleteExecutor": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 1,
+        "fieldCount": 0,
+        "overriddenMethodCount": 2
+      },
+      "abc": {
+        "assignments": 12,
+        "branches": 36,
+        "conditions": 6,
+        "value": 38.41874542459709
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/undo/JSONBasedUndoLogParser": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 0,
+        "overriddenMethodCount": 2
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 3,
+        "conditions": 0,
+        "value": 3.0
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/undo/UndoExecutorFactory": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 0,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 9,
+        "conditions": 2,
+        "value": 9.219544457292887
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/undo/UndoLogParserFactory": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 0,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 2,
+        "conditions": 0,
+        "value": 2.0
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/undo/UndoLogParser": {
+      "kind": "interface",
+      "abc": {
+        "assignments": 0,
+        "branches": 0,
+        "conditions": 0,
+        "value": 0.0
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/AbstractDataSourceProxy": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 1,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 8,
+        "conditions": 0,
+        "value": 8.0
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/StatementProxy": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 1,
+        "fieldCount": 0,
+        "overriddenMethodCount": 1
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 9,
+        "conditions": 0,
+        "value": 9.0
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/DataSourceManager$SingletonHolder": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 1,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 2,
+        "conditions": 0,
+        "value": 2.0
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/exec/Executor": {
+      "kind": "interface",
+      "abc": {
+        "assignments": 0,
+        "branches": 0,
+        "conditions": 0,
+        "value": 0.0
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/exec/UpdateExecutor": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 2,
+        "fieldCount": 0,
+        "overriddenMethodCount": 2
+      },
+      "abc": {
+        "assignments": 38,
+        "branches": 90,
+        "conditions": 22,
+        "value": 100.13990213696037
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/exec/InsertExecutor": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 2,
+        "fieldCount": 0,
+        "overriddenMethodCount": 2
+      },
+      "abc": {
+        "assignments": 32,
+        "branches": 73,
+        "conditions": 18,
+        "value": 81.7129120763665
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/exec/LockRetryController": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 4,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 1,
+        "branches": 7,
+        "conditions": 1,
+        "value": 7.14142842854285
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/exec/SelectForUpdateExecutor": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 1,
+        "fieldCount": 0,
+        "overriddenMethodCount": 1
+      },
+      "abc": {
+        "assignments": 26,
+        "branches": 59,
+        "conditions": 18,
+        "value": 66.94027188471824
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/exec/LockWaitTimeoutException": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 1,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 3,
+        "conditions": 0,
+        "value": 3.0
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/exec/ExecuteTemplate$1": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 1,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 4,
+        "branches": 5,
+        "conditions": 0,
+        "value": 6.4031242374328485
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/exec/StatementCallback": {
+      "kind": "interface",
+      "abc": {
+        "assignments": 0,
+        "branches": 0,
+        "conditions": 0,
+        "value": 0.0
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/exec/ExecuteTemplate": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 0,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 10,
+        "branches": 18,
+        "conditions": 4,
+        "value": 20.97617696340303
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/exec/BaseTransactionalExecutor": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 4,
+        "overriddenMethodCount": 1
+      },
+      "abc": {
+        "assignments": 4,
+        "branches": 22,
+        "conditions": 3,
+        "value": 22.561028345356956
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/exec/DeleteExecutor": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 2,
+        "fieldCount": 0,
+        "overriddenMethodCount": 2
+      },
+      "abc": {
+        "assignments": 23,
+        "branches": 48,
+        "conditions": 12,
+        "value": 54.56189146281496
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/exec/AbstractDMLBaseExecutor": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 1,
+        "fieldCount": 0,
+        "overriddenMethodCount": 1
+      },
+      "abc": {
+        "assignments": 10,
+        "branches": 21,
+        "conditions": 1,
+        "value": 23.280893453645632
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/exec/LockConflictException": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 0,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 1,
+        "conditions": 0,
+        "value": 1.0
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/exec/PlainExecutor": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 3,
+        "overriddenMethodCount": 1
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 3,
+        "conditions": 0,
+        "value": 3.0
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/AsyncWorker": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 4,
+        "overriddenMethodCount": 2
+      },
+      "abc": {
+        "assignments": 19,
+        "branches": 69,
+        "conditions": 9,
+        "value": 72.131823767322
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/ConnectionContext": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 4,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 2,
+        "branches": 24,
+        "conditions": 9,
+        "value": 25.709920264364882
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/AbstractPreparedStatementProxy": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 2,
+        "fieldCount": 1,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 2,
+        "branches": 117,
+        "conditions": 1,
+        "value": 117.02136557056579
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/AsyncWorker$1": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 1,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 1,
+        "branches": 9,
+        "conditions": 0,
+        "value": 9.055385138137417
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/sql/SQLParsingException": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 0,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 3,
+        "conditions": 0,
+        "value": 3.0
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/sql/SQLDeleteRecognizer": {
+      "kind": "interface",
+      "abc": {
+        "assignments": 0,
+        "branches": 0,
+        "conditions": 0,
+        "value": 0.0
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/sql/SQLVisitorFactory": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 0,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 11,
+        "branches": 17,
+        "conditions": 8,
+        "value": 21.77154105707724
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/sql/SQLRecognizer": {
+      "kind": "interface",
+      "abc": {
+        "assignments": 0,
+        "branches": 0,
+        "conditions": 0,
+        "value": 0.0
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/sql/SQLUpdateRecognizer": {
+      "kind": "interface",
+      "abc": {
+        "assignments": 0,
+        "branches": 0,
+        "conditions": 0,
+        "value": 0.0
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/sql/WhereRecognizer": {
+      "kind": "interface",
+      "abc": {
+        "assignments": 0,
+        "branches": 0,
+        "conditions": 0,
+        "value": 0.0
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/sql/struct/TableRecords": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 3,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 10,
+        "branches": 36,
+        "conditions": 4,
+        "value": 37.57658845611187
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/sql/struct/KeyType": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 3,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 5,
+        "conditions": 0,
+        "value": 5.0
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/sql/struct/Field": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 4,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 5,
+        "conditions": 0,
+        "value": 5.0
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/sql/struct/Null": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 1,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 2,
+        "conditions": 0,
+        "value": 2.0
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/sql/struct/TableMeta$1": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 1,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 2,
+        "branches": 8,
+        "conditions": 1,
+        "value": 8.306623862918075
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/sql/struct/TableRecords$1": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 2,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 5,
+        "branches": 12,
+        "conditions": 3,
+        "value": 13.341664064126334
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/sql/struct/TableMetaCache": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 3,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 47,
+        "branches": 213,
+        "conditions": 34,
+        "value": 220.75778581966253
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/sql/struct/IndexMeta": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 9,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 10,
+        "conditions": 0,
+        "value": 10.0
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/sql/struct/TableMetaCache$1": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 2,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 3,
+        "conditions": 0,
+        "value": 3.0
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/sql/struct/TableMeta": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 3,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 29,
+        "branches": 109,
+        "conditions": 21,
+        "value": 114.73011810331235
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/sql/struct/IndexType": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 6,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 4,
+        "branches": 14,
+        "conditions": 2,
+        "value": 14.696938456699069
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/sql/struct/Row": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 1,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 3,
+        "branches": 11,
+        "conditions": 3,
+        "value": 11.789826122551595
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/sql/struct/ColumnMeta": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 18,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 50,
+        "conditions": 0,
+        "value": 50.0
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/sql/struct/TableRecords$2": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 1,
+        "fieldCount": 0,
+        "overriddenMethodCount": 4
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 4,
+        "conditions": 0,
+        "value": 4.0
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/sql/struct/TableMeta$2": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 1,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 4,
+        "branches": 5,
+        "conditions": 0,
+        "value": 6.4031242374328485
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/sql/SQLInsertRecognizer": {
+      "kind": "interface",
+      "abc": {
+        "assignments": 0,
+        "branches": 0,
+        "conditions": 0,
+        "value": 0.0
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/sql/druid/MySQLSelectForUpdateRecognizer$1": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 3,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 1,
+        "branches": 8,
+        "conditions": 1,
+        "value": 8.12403840463596
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/sql/druid/MySQLDeleteRecognizer": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 1,
+        "fieldCount": 1,
+        "overriddenMethodCount": 5
+      },
+      "abc": {
+        "assignments": 10,
+        "branches": 21,
+        "conditions": 2,
+        "value": 23.345235059857504
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/sql/druid/MySQLUpdateRecognizer": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 1,
+        "fieldCount": 1,
+        "overriddenMethodCount": 7
+      },
+      "abc": {
+        "assignments": 23,
+        "branches": 66,
+        "conditions": 9,
+        "value": 70.46985170979147
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/sql/druid/BaseRecognizer": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 1,
+        "overriddenMethodCount": 1
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 1,
+        "conditions": 0,
+        "value": 1.0
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/sql/druid/MySQLSelectForUpdateRecognizer": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 1,
+        "fieldCount": 1,
+        "overriddenMethodCount": 5
+      },
+      "abc": {
+        "assignments": 18,
+        "branches": 29,
+        "conditions": 4,
+        "value": 34.36568055487916
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/sql/druid/MySQLSelectForUpdateRecognizer$2": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 1,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 3,
+        "conditions": 0,
+        "value": 3.0
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/sql/druid/MySQLUpdateRecognizer$1": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 3,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 1,
+        "branches": 8,
+        "conditions": 1,
+        "value": 8.12403840463596
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/sql/druid/MySQLInsertRecognizer$1": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 1,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 3,
+        "conditions": 0,
+        "value": 3.0
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/sql/druid/MySQLDeleteRecognizer$1": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 1,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 3,
+        "conditions": 0,
+        "value": 3.0
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/sql/druid/MySQLInsertRecognizer": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 1,
+        "fieldCount": 1,
+        "overriddenMethodCount": 5
+      },
+      "abc": {
+        "assignments": 16,
+        "branches": 53,
+        "conditions": 6,
+        "value": 55.68662316930342
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/sql/druid/MySQLUpdateRecognizer$2": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 1,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 3,
+        "conditions": 0,
+        "value": 3.0
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/sql/druid/BaseRecognizer$VMarker": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 0,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 1,
+        "conditions": 0,
+        "value": 1.0
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/sql/druid/MySQLDeleteRecognizer$2": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 3,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 1,
+        "branches": 8,
+        "conditions": 1,
+        "value": 8.12403840463596
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/sql/SQLSelectRecognizer": {
+      "kind": "interface",
+      "abc": {
+        "assignments": 0,
+        "branches": 0,
+        "conditions": 0,
+        "value": 0.0
+      }
+    },
+    "com/alibaba/fescar/rm/datasource/sql/SQLType": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 49,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 4,
+        "branches": 57,
+        "conditions": 2,
+        "value": 57.175169435691224
+      }
+    },
+    "com/alibaba/fescar/rm/AbstractRMHandlerAT$1": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 1,
+        "overriddenMethodCount": 1
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 3,
+        "conditions": 0,
+        "value": 3.0
+      }
+    },
+    "com/alibaba/fescar/rm/AbstractRMHandlerAT": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 1,
+        "fieldCount": 0,
+        "overriddenMethodCount": 4
+      },
+      "abc": {
+        "assignments": 3,
+        "branches": 11,
+        "conditions": 1,
+        "value": 11.445523142259598
+      }
+    },
+    "com/alibaba/fescar/rm/AbstractRMHandlerAT$2": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 1,
+        "overriddenMethodCount": 1
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 3,
+        "conditions": 0,
+        "value": 3.0
+      }
+    },
+    "com/alibaba/fescar/rm/RMClientAT": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 0,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 2,
+        "branches": 11,
+        "conditions": 0,
+        "value": 11.180339887498949
+      }
+    },
+    "com/alibaba/fescar/rm/RMHandlerAT": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 2,
+        "fieldCount": 2,
+        "overriddenMethodCount": 2
+      },
+      "abc": {
+        "assignments": 10,
+        "branches": 45,
+        "conditions": 0,
+        "value": 46.09772228646444
+      }
+    },
+    "com/alibaba/fescar/tm/api/DemoCode$1": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 1,
+        "overriddenMethodCount": 3
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 4,
+        "conditions": 0,
+        "value": 4.0
+      }
+    },
+    "com/alibaba/fescar/tm/api/DemoCode$MyFailureHandler$2": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 3,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 1,
+        "branches": 3,
+        "conditions": 0,
+        "value": 3.1622776601683795
+      }
+    },
+    "com/alibaba/fescar/tm/api/DemoCode$MyFailureHandler": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 1,
+        "overriddenMethodCount": 3
+      },
+      "abc": {
+        "assignments": 2,
+        "branches": 26,
+        "conditions": 0,
+        "value": 26.076809620810597
+      }
+    },
+    "com/alibaba/fescar/tm/api/DemoCode$2": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 1,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 4,
+        "branches": 5,
+        "conditions": 0,
+        "value": 6.4031242374328485
+      }
+    },
+    "com/alibaba/fescar/tm/api/DemoCode$MyFailureHandler$1": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 3,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 1,
+        "branches": 3,
+        "conditions": 0,
+        "value": 3.1622776601683795
+      }
+    },
+    "com/alibaba/fescar/tm/api/DemoCode": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 0,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 12,
+        "branches": 39,
+        "conditions": 1,
+        "value": 40.8166632639171
+      }
+    },
+    "com/alibaba/fescar/tm/dubbo/impl/OrderServiceImpl": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 3,
+        "overriddenMethodCount": 1
+      },
+      "abc": {
+        "assignments": 7,
+        "branches": 27,
+        "conditions": 0,
+        "value": 27.892651361962706
+      }
+    },
+    "com/alibaba/fescar/tm/dubbo/impl/StorageServiceImpl": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 2,
+        "overriddenMethodCount": 1
+      },
+      "abc": {
+        "assignments": 4,
+        "branches": 19,
+        "conditions": 0,
+        "value": 19.4164878389476
+      }
+    },
+    "com/alibaba/fescar/tm/dubbo/impl/OrderServiceImpl$1": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 2,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 1,
+        "branches": 8,
+        "conditions": 0,
+        "value": 8.06225774829855
+      }
+    },
+    "com/alibaba/fescar/tm/dubbo/impl/BusinessServiceImpl": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 3,
+        "overriddenMethodCount": 1
+      },
+      "abc": {
+        "assignments": 2,
+        "branches": 19,
+        "conditions": 0,
+        "value": 19.1049731745428
+      }
+    },
+    "com/alibaba/fescar/tm/dubbo/impl/AccountServiceImpl": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 2,
+        "overriddenMethodCount": 1
+      },
+      "abc": {
+        "assignments": 4,
+        "branches": 19,
+        "conditions": 0,
+        "value": 19.4164878389476
+      }
+    },
+    "com/alibaba/fescar/tm/dubbo/BusinessService": {
+      "kind": "interface",
+      "abc": {
+        "assignments": 0,
+        "branches": 0,
+        "conditions": 0,
+        "value": 0.0
+      }
+    },
+    "com/alibaba/fescar/tm/dubbo/StorageService": {
+      "kind": "interface",
+      "abc": {
+        "assignments": 0,
+        "branches": 0,
+        "conditions": 0,
+        "value": 0.0
+      }
+    },
+    "com/alibaba/fescar/tm/dubbo/AccountService": {
+      "kind": "interface",
+      "abc": {
+        "assignments": 0,
+        "branches": 0,
+        "conditions": 0,
+        "value": 0.0
+      }
+    },
+    "com/alibaba/fescar/tm/dubbo/Order": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 5,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 16,
+        "conditions": 0,
+        "value": 16.0
+      }
+    },
+    "com/alibaba/fescar/tm/dubbo/OrderService": {
+      "kind": "interface",
+      "abc": {
+        "assignments": 0,
+        "branches": 0,
+        "conditions": 0,
+        "value": 0.0
+      }
+    },
+    "com/alibaba/fescar/dubbo/TransactionPropagationFilter": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 1,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 8,
+        "branches": 71,
+        "conditions": 12,
+        "value": 72.44998274671983
+      }
+    },
+    "com/alibaba/fescar/spring/annotation/GlobalTransactionalInterceptor$1": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 3,
+        "overriddenMethodCount": 3
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 7,
+        "conditions": 1,
+        "value": 7.0710678118654755
+      }
+    },
+    "com/alibaba/fescar/spring/annotation/MethodDesc": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 2,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 0,
+        "branches": 1,
+        "conditions": 0,
+        "value": 1.0
+      }
+    },
+    "com/alibaba/fescar/spring/annotation/GlobalTransactionalInterceptor$2": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 1,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 4,
+        "branches": 5,
+        "conditions": 0,
+        "value": 6.4031242374328485
+      }
+    },
+    "com/alibaba/fescar/spring/annotation/GlobalTransactionalInterceptor": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 3,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 12,
+        "branches": 41,
+        "conditions": 6,
+        "value": 43.139309220245984
+      }
+    },
+    "com/alibaba/fescar/spring/annotation/GlobalTransactional": {
+      "kind": "interface",
+      "abc": {
+        "assignments": 0,
+        "branches": 0,
+        "conditions": 0,
+        "value": 0.0
+      }
+    },
+    "com/alibaba/fescar/spring/annotation/GlobalTransactionScanner": {
+      "kind": "class",
+      "classMetrics": {
+        "inheritanceDepth": 0,
+        "fieldCount": 12,
+        "overriddenMethodCount": 0
+      },
+      "abc": {
+        "assignments": 24,
+        "branches": 85,
+        "conditions": 19,
+        "value": 90.34378783292186
+      }
+    }
+  }
+}
