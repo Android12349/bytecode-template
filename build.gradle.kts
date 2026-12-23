@@ -49,4 +49,7 @@ dependencies {
 
 tasks.test {
     useJUnitPlatform()
+    val agentJar = coverageAgentJar.flatMap { it.archiveFile }
+    inputs.file(agentJar).withPropertyName("coverageAgentJar")
+    systemProperty("coverageAgentJar", agentJar.get().asFile.absolutePath)
 }

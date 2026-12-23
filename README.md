@@ -132,3 +132,12 @@
 ```
 
 Анализатор читает `.class`-файлы из архива без запуска приложения. Консоль и JSON содержат метрики наследования, ABC, число объявленных полей и число переопределённых или реализованных методов. В JSON `project` содержит сводку по JAR, а `types` — результаты по классам и интерфейсам.
+
+## Запуск агента покрытия
+
+Собирается отдельный JAR агента. После знака `=` указывается пакет приложения и, через запятую, путь к JSON. Агент берёт классы этого пакета и его подпакетов. По умолчанию используются пакет `org.example` и файл `build/reports/coverage/coverage.json`.
+
+```powershell
+.\gradlew.bat coverageAgentJar
+java '-javaagent:build/libs/coverage-agent.jar=com.example,build/reports/coverage/app.json' -jar path/to/app.jar
+```
