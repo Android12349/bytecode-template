@@ -9,6 +9,20 @@ application {
     mainClass.set("org.example.Example")
 }
 
+val coverageAgent by sourceSets.creating
+
+val coverageAgentJar by tasks.registering(Jar::class) {
+    archiveFileName.set("coverage-agent.jar")
+    from(coverageAgent.output)
+    manifest {
+        attributes["Premain-Class"] = "org.example.coverage.CoverageAgent"
+    }
+}
+
+tasks.assemble {
+    dependsOn(coverageAgentJar)
+}
+
 repositories {
     mavenCentral()
 }
